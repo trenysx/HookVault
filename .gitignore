@@ -1,0 +1,9 @@
+# Foundry build artifacts
+out/
+cache/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
