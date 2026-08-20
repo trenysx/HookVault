@@ -1,1 +1,1 @@
-test_ClearReports|test_RunAllScenariosProducesFiveReports|test_SetupPoolInitializes|test_VulnerableHookIsFlaggedByReentrancyScenario
+test_M2_FuzzSequenceRuns
